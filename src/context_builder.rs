@@ -131,7 +131,7 @@ impl ContextBuilder {
     }
 
     /// Reads a texture from the specified image file.  See [`register_texture`](#method.register_texture).
-    /// Requires you to enable the `image` feature in `Cargo.toml` to enable the dependancy on the
+    /// Requires you to enable the `image` feature in `Cargo.toml` to enable the dependency on the
     /// [`image`](https://github.com/image-rs/image) crate.
     #[cfg(feature="image")]
     pub fn register_texture_from_file<T: Into<String>>(
